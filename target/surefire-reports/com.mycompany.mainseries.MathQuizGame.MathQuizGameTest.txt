@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.mainseries.MathQuizGame.MathQuizGameTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 0.019 s <<< FAILURE! - in com.mycompany.mainseries.MathQuizGame.MathQuizGameTest
+testStudentPlayerInheritance(com.mycompany.mainseries.MathQuizGame.MathQuizGameTest)  Time elapsed: 0.002 s  <<< FAILURE!
+org.junit.ComparisonFailure: expected:<Student[]> but was:<Student[Player]>
+	at com.mycompany.mainseries.MathQuizGame.MathQuizGameTest.testStudentPlayerInheritance(MathQuizGameTest.java:42)
+
+testAdvancedPlayerInheritance(com.mycompany.mainseries.MathQuizGame.MathQuizGameTest)  Time elapsed: 0.001 s  <<< FAILURE!
+org.junit.ComparisonFailure: expected:<Advanced[]> but was:<Advanced[Player]>
+	at com.mycompany.mainseries.MathQuizGame.MathQuizGameTest.testAdvancedPlayerInheritance(MathQuizGameTest.java:54)
+
+testHighScoreTracking(com.mycompany.mainseries.MathQuizGame.MathQuizGameTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: expected:<8> but was:<5>
+	at com.mycompany.mainseries.MathQuizGame.MathQuizGameTest.testHighScoreTracking(MathQuizGameTest.java:70)
+
+testPlayerCreation(com.mycompany.mainseries.MathQuizGame.MathQuizGameTest)  Time elapsed: 0 s  <<< FAILURE!
+org.junit.ComparisonFailure: expected:<Regular[]> but was:<Regular[Player]>
+	at com.mycompany.mainseries.MathQuizGame.MathQuizGameTest.testPlayerCreation(MathQuizGameTest.java:35)
+
